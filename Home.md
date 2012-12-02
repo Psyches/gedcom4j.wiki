@@ -1,1 +1,1 @@
-Welcome to the gedcom4j wiki!
+Information and documentation for gedcom4j can be found at http://gedcom4j.org
